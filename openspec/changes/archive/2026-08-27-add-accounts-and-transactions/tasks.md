@@ -97,4 +97,4 @@
 - [x] 9.6 R8 activo em `release` e build de release a arrancar — R4 — `assembleRelease` com `minifyReleaseWithR8` conclui com sucesso
 - [x] 9.7 Fluxo completo verificado em emulador API 24, não apenas no dispositivo de desenvolvimento — `connectedDebugAndroidTest` verde em Pixel_API_24 (Android 7.0)
 - [x] 9.8 `openspec validate add-accounts-and-transactions --strict` passa
-- [ ] 9.9 PR aberto a referenciar `proposal.md`, com o risco A1 e o seu âmbito de aceitação citados no corpo — por fazer (requer decisão do utilizador sobre remoto/push)
+- [x] 9.9 PR aberto a referenciar `proposal.md`, com o risco A1 e o seu âmbito de aceitação citados no corpo — https://github.com/amigy85/Personal_Fin/pull/1, corpo com A1 citado directamente no texto
