@@ -1,1 +1,14 @@
 .idea/
+.claude/scheduled_tasks.lock
+local.properties
+.gradle/
+build/
+*/build/
+*/*/build/
+*/*/*/build/
+.kotlin/
+captures/
+*.apk
+*.ap_
+*.dex
+*.class
